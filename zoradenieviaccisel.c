@@ -66,7 +66,7 @@ int main() {
         }
     }
 
-    printf("\nCisla bez duplikatov:\n");
+    printf("\nBez duplikatov:\n");
 
     for (int i = 0; i < novyPocet; i++) {
         printf("%d\n", novePole[i]);
